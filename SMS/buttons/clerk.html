@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clerk Portal | SMS</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="clerk-page">
+    <header class="header">
+        <h1>Clerk Dashboard</h1>
+    </header>
+
+    <main class="clerk-container">
+        <!-- Add Student Section -->
+        <section class="card add-student-section">
+            <h2>Add New Student Record</h2>
+            <form class="student-form" id="studentForm">
+                <input type="text" id="studentName" placeholder="Full Name" required>
+                <input type="text" id="rollNo" placeholder="Roll No" required>
+                <input type="text" id="address" placeholder="Address" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="tel" id="contact" placeholder="Contact No" required>
+                <button type="submit">Add Record</button>
+            </form>
+            <p id="msg"></p>
+        </section>
+
+        <!-- Records Table -->
+        <section class="card records-section">
+            <h2>Student Records</h2>
+            <table id="recordsTable">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Roll No</th>
+                        <th>Address</th>
+                        <th>Email</th>
+                        <th>Contact</th>
+                    </tr>
+                </thead>
+                <tbody id="studentRecords">
+                    <!-- Students data will be dynamically loaded here -->
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Logout -->
+        <a href="../index.html" class="logout">Logout</a>
+
+        <footer>© 2025 School Management System | Principal Panel</footer>
+        
+    </main>
+
+    
+    <script src="../script.js"></script>  
+
+
+</body>
+
+</html>

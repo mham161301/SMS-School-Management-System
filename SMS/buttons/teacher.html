@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Teacher Dashboard | SMS</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="teach-page">
+    <header>
+        <h1>Teacher Dashboard</h1>
+    </header>
+
+    <main class="dashboard">
+
+        <!-- View Notices -->
+        <section class="card" id="viewNotices">
+            <h2>📢 View Notices</h2>
+            <table id="noticesTable">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Title</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Notices will be dynamically added here. -->
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Upload Attendance -->
+        <section class="card" id="attendanceSection">
+            <h2>📝 Upload Attendance</h2>
+            <form id="attendanceForm" enctype="multipart/form-data" onsubmit="return false;">
+                <input type="text" id="className" placeholder="Class Name" required>
+                <input type="date" id="attendanceDate" required>
+                <input type="file" id="attendanceFile" accept=".csv, .xlsx, .pdf" required>
+                <button type="submit" id="uploadAttendanceBtn">Upload Attendance</button>
+            </form>
+            <p id="attendanceMsg"></p>
+        </section>
+
+        <!-- Upload Assignment -->
+        <section class="card" id="assignmentSection">
+            <h2>📚 Upload Assignment</h2>
+            <form id="assignmentForm" enctype="multipart/form-data" onsubmit="return false;">
+                <input type="text" id="assignmentTitle" placeholder="Assignment Title" required>
+                <textarea id="assignmentDesc" placeholder="Assignment Description" required></textarea>
+                <input type="date" id="dueDate" required>
+                <input type="file" id="assignmentFile" accept=".pdf, .docx">
+                <button type="submit" id="uploadAssignmentBtn">Upload Assignment</button>
+            </form>
+            <p id="assignmentMsg"></p>
+        </section>
+
+        <!-- View uploaded assignments -->
+        <section class="card" id="viewAssignments">
+            <h2>📂 View Uploaded Assignments</h2>
+            <table id="assignmentsTable">
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Due Date</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Uploaded assignments will appear here. -->
+                </tbody>
+            </table>
+        </section>
+
+        <!-- View assignments submitted by students-->
+        <section class="card teacher-view-submitted">
+            <h2>View Submitted Assignments</h2>
+          
+            <table class="submitted-table">
+                <thead>
+                    <tr>
+                        <th>Student Name</th>
+                        <th>Roll No</th>
+                        <th>Assignment Title</th>
+                        <th>Submission Date</th>
+                        <th>Download</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Submitted assignments will be loaded here. -->
+                </tbody>
+            </table>
+        </section>
+          
+
+        <!-- Logout -->
+        <a href="../index.html" class="logout">Logout</a>
+
+        <footer>© 2025 School Management System | Teacher Panel</footer>
+
+    </div>
+
+  
+    <script src="../script.js"></script>  
+
+
+</body>
+
+</html>

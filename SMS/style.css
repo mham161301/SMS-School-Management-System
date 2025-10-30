@@ -1,0 +1,987 @@
+/* 🌍 Global resets and animations */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    font-family: 'Poppins', sans-serif;
+  }
+  
+
+
+
+
+
+
+
+
+
+/* index : Body */
+.main-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1c1c1c, #2f3640);
+    color: #f5f6fa;
+    font-family: 'Poppins', sans-serif;
+    padding: 40px 0;
+}
+  
+/* index : Whole content */
+.main-page .container {
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+  
+/* index : Title */
+.main-page .animated-title {
+    font-size: 60px;
+    font-weight: 800;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #00a8ff, #9c88ff, #00a8ff);
+    background-size: 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: glowMove 4s infinite linear;
+    letter-spacing: 3px;
+    text-align: center;
+    margin-bottom: 40px;
+    text-shadow: 0 0 20px rgba(0, 168, 255, 0.7);
+  }
+  
+/* index : Teacher name */
+  .main-page .submitted-to {
+    font-size: 24px;
+    color: #b3daff;
+    margin-bottom: 15px;
+    text-shadow: 0 0 10px rgba(0, 168, 255, 0.6);
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    animation: fadeIn 1.2s ease-in-out;
+  }
+  .main-page .teacher-name {
+    background: linear-gradient(90deg, #00a8ff, #6dd5fa, #ffffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+    text-shadow: 0 0 15px rgba(0, 168, 255, 0.7);
+    animation: glowPulse 2s infinite alternate;
+  }
+  .main-page .submitted-to::after {
+    content: "";
+    display: block;
+    width: 80%;
+    height: 1px;
+    margin: 10px auto 0;
+    background: linear-gradient(90deg, transparent, #00a8ff, transparent);
+  }
+  
+  /* index : Team members */
+  .main-page .team-section {
+    text-align: center;
+    padding: 50px 0;
+    animation: slideUp 1.5s ease-in-out;
+  }
+  .main-page .team-section h2 {
+    color: #00a8ff;
+    font-size: 40px;
+    margin-bottom: 40px;
+    margin-top: 0;
+  }
+  .main-page .team-container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+  }
+  .main-page .member {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    padding: 20px 20px;
+    width: 220px;
+    backdrop-filter: blur(8px);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    box-shadow: 0 0 10px rgba(0, 168, 255, 0.2);
+  }
+  .main-page .member:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px rgba(0, 168, 255, 0.6);
+  }
+  .main-page .member img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #00a8ff;
+    margin-bottom: 15px;
+  }
+  .main-page .member h3 {
+    font-size: 24px;
+    color: #fff;
+    margin-bottom: 5px;
+  }
+  .main-page .member p {
+    color: #aaa;
+    font-size: 20px;
+  }
+      
+  /* index : Buttons section */
+.main-page .buttons h2 {
+    color: #00a8ff;
+    font-size: 40px;
+    margin-bottom: 40px;
+    margin-top: 0;
+  }
+  .main-page .buttons-link {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    animation: fadeInButtons 2.5s ease-in-out;
+    margin-bottom: 50px;
+  }
+  .main-page button {
+    background: linear-gradient(135deg, #00a8ff, #9c88ff);
+    border: none;
+    color: white;
+    font-size: 1rem;
+    padding: 10px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  }
+  .main-page button:hover {
+    transform: scale(1.08);
+    background: linear-gradient(135deg, #9c88ff, #00a8ff);
+    box-shadow: 0 0 20px rgba(156, 136, 255, 0.6);
+  }
+  
+  /* index : Animations */
+  @keyframes glowMove {
+    0% { background-position: 0%; }
+    100% { background-position: 200%; }
+  }
+
+  @keyframes glowPulse {
+    from { text-shadow: 0 0 10px rgba(0, 168, 255, 0.4); }
+    to { text-shadow: 0 0 25px rgba(0, 168, 255, 0.9); }
+  }
+
+  @keyframes glow {
+    0% {
+      text-shadow: 0 0 10px #00a8ff;
+    }
+    100% {
+      text-shadow: 0 0 25px #9c88ff;
+    }
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  @keyframes slideUp {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+  
+  @keyframes fadeInButtons {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+
+
+
+
+
+
+
+
+
+  /* login : Body */
+.login-page {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  /* login : Whole content */
+  .login-container {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 40px 60px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    backdrop-filter: blur(10px);
+    animation: slideUp 1s ease-in-out;
+  }
+  .login-container h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #00a8ff, #9c88ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .login-container label {
+    display: block;
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  .login-container input {
+    padding: 10px;
+    width: 100%;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    margin-bottom: 20px;
+    background: rgba(255,255,255,0.1);
+    color: white;
+    font-size: 16px;
+  }
+  .login-container button {
+    background: linear-gradient(135deg, #00a8ff, #9c88ff);
+    border: none;
+    padding: 10px 30px;
+    border-radius: 25px;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-top: 10px;
+  }
+  .login-container button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(0,168,255,0.6);
+  }
+  .error-msg {
+    color: #ff6b6b;
+    margin-top: 10px;
+    font-size: 14px;
+  }
+  .back-home {
+    margin-top: 20px;
+    background: transparent;
+    border: 1px solid #00a8ff;
+    color: #00a8ff;
+    padding: 8px 20px;
+    border-radius: 25px;
+    transition: 0.3s ease;
+  }
+
+  .back-home:hover {
+    background: #00a8ff;
+    color: white;
+  }  
+  
+
+
+
+
+
+
+
+
+
+/* principal : Body */
+  body.prin-page {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #0b0f19, #1a2235);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* principal : Whole content */
+  .prin-page main {
+    width: 90%;
+    max-width: 1000px;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  /* principal : Title */
+  .prin-page header {
+    width: 100%;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 32px;
+    font-weight: 700;
+    color: #00a8ff;
+    text-shadow: 0 0 15px #00a8ff;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  /* principal : All cards */
+  .prin-page .card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 0 15px rgba(0, 168, 255, 0.2);
+    backdrop-filter: blur(10px);
+    animation: fadeIn 1.2s ease-in-out;
+  }
+  .prin-page h2 {
+    color: #00a8ff;
+    margin-bottom: 15px;
+  }
+
+  /* principal : 1st card - School overview */
+  .prin-page .stats {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .prin-page .stat-box {
+    flex: 1 1 220px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0, 168, 255, 0.2);
+    transition: 0.3s;
+  }
+  .prin-page .stat-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px rgba(0, 168, 255, 0.6);
+  }
+  .prin-page .stat-number {
+    font-size: 36px;
+    font-weight: 700;
+    color: #6dd5fa;
+  }
+
+  /* principal : 2nd card - Edit school data */
+  .prin-page form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  .prin-page input,
+  .prin-page select,
+  .prin-page textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 14px;
+  }
+  .prin-page button {
+    background: #00a8ff;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+  }
+  .prin-page button:hover {
+    background: #0090e0;
+    box-shadow: 0 0 15px #00a8ff;
+  }
+
+  /* principal : 3rd card - Post notice */
+  .prin-page table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 14px;
+  }
+  .prin-page th,
+  .prin-page td {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 10px;
+    text-align: left;
+  }
+  .prin-page th {
+    color: #00a8ff;
+  }
+        /* Drop-down menu */
+  .prin-page .noticeFor select {
+    width: 100%;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    margin-bottom: 20px;
+    transition: 0.3s ease;
+  }
+  .prin-page .noticeFor select:hover {
+    background: rgba(0, 168, 255, 0.15);
+  }
+  .prin-page .noticeFor option {
+    background: #00a8ff;
+    color: #fff;
+  }
+
+  /* principal : Logout */
+  .prin-page .logout {
+    display: block;
+    text-align: center;
+    margin: 40px auto 20px;
+    width: 150px;
+    text-decoration: none;
+    background: #ff4747;
+    color: #fff;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+  }
+  .prin-page .logout:hover {
+    background: #e63e3e;
+    box-shadow: 0 0 10px #ff4747;
+  }
+
+  /* principal : Footer */
+  .prin-page footer {
+    margin: 50px 0 20px;
+    font-size: 13px;
+    color: #aaa;
+    text-align: center;
+  }
+
+  /* principal : Animations */
+  @keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+
+  
+
+
+
+
+
+
+
+
+  /* teacher : Body */
+  body.teach-page {
+    font-family: "Poppins", sans-serif;
+    background: radial-gradient(circle at top left, #0a0a0f, #000);
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+
+  /* teacher : Title */
+  .teach-page header {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(6px);
+  }
+  .teach-page header h1 {
+    font-size: 2rem;
+    color: #00a8ff;
+    text-shadow: 0 0 15px #00a8ff;
+    animation: fadeIn 1.5s ease-in-out;
+  }
+
+  /* teacher : Whole content */
+  .teach-page .dashboard {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+  }
+
+  /* teacher : All cards */
+  .teach-page .card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 0 10px rgba(0, 168, 255, 0.3);
+    animation: slideUp 1s ease;
+  }
+  .teach-page .card h2 {
+    color: #00a8ff;
+    margin-bottom: 20px;
+    text-shadow: 0 0 8px #00a8ff;
+  }
+  .teach-page input,
+  .teach-page textarea,
+  .teach-page select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    font-size: 1rem;
+    margin-bottom: 15px;
+    outline: none;
+    transition: 0.3s;
+  }
+  .teach-page input:hover,
+  .teach-page textarea:hover,
+  .teach-page select:hover {
+    background: rgba(0, 168, 255, 0.15);
+  }
+  .teach-page button {
+    background: #00a8ff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  .teach-page button:hover {
+    background: #007acc;
+    box-shadow: 0 0 10px #00a8ff;
+  }
+
+  /* teacher : 4th card - View uploaded assignments */
+  .teach-page table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+  }
+  .teach-page th,
+  .teach-page td {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 10px;
+    text-align: left;
+  }
+  .teach-page th {
+    color: #00a8ff;
+  }
+
+  /* teacher : 5th cards - View submitted assignments */
+.teacher-view-submitted {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    border-radius: 12px;
+    width: 85%;
+    margin: 30px auto;
+    color: white;
+    box-shadow: 0 0 12px rgba(255,255,255,0.15);
+  }
+  .teacher-view-submitted h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #00c6ff;
+  }
+  .submitted-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+  }
+  .submitted-table th,
+  .submitted-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+  }
+  .submitted-table th {
+    background: rgba(255,255,255,0.15);
+    color: #00c6ff;
+  }
+  .submitted-table tr:hover {
+    background: rgba(255,255,255,0.05);
+  }
+  .download-btn {
+    background: #00c6ff;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  .download-btn:hover {
+    background: #0084ff;
+    transform: scale(1.05);
+  }  
+
+  /* teacher : logout */
+  .teach-page .logout {
+    display: block;
+    text-align: center;
+    margin: 40px auto 20px;
+    width: 150px;
+    text-decoration: none;
+    background: #ff4747;
+    color: #fff;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+  }
+  .teach-page .logout:hover {
+    background: #e63e3e;
+    box-shadow: 0 0 10px #ff4747;
+  }
+
+  /* teacher : Footer */
+  .teach-page footer {
+    margin: 50px 0 20px;
+    font-size: 13px;
+    color: #aaa;
+    text-align: center;
+  }
+
+  /* teacher : Animations */
+  @keyframes slideUp {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  
+
+
+
+
+
+
+
+
+  /* student : Body */
+.student-page {
+    background: linear-gradient(135deg, #0a0f1a, #111c2d);
+    color: white;
+    font-family: "Poppins", sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* student : Whole content */
+  .student-container {
+    max-width: 800px;
+    margin: 80px auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+  
+  /* student : Title */
+  .student-page header {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(6px);
+  }
+  .student-page header h1 {
+    font-size: 2rem;
+    color: #00a8ff;
+    text-shadow: 0 0 15px #00a8ff;
+    animation: fadeIn 1.5s ease-in-out;
+  }
+  
+  /* student : Both sections */
+  section {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 180, 216, 0.3);
+    transition: transform 0.3s ease;
+  }
+  section:hover {
+    transform: translateY(-5px);
+  }
+  h2 {
+    color: #00b4d8;
+    text-align: center;
+    margin-bottom: 15px;
+  }
+
+  /* student : Notices from principal */
+  .notice-list {
+    list-style: none;
+    padding: 0;
+  }
+  .notice-list li {
+    background: rgba(0, 180, 216, 0.1);
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 8px;
+  }
+  
+  /* student : View teacher's assignments */
+.student-view-assignments {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    border-radius: 12px;
+    width: 80%;
+    margin: 30px auto;
+    color: white;
+    text-align: left;
+    box-shadow: 0 0 10px rgba(255,255,255,0.2);
+  }
+  .student-view-assignments h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #00c6ff;
+  }
+  .teacher-assignment {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+  }
+  .teacher-assignment h3 {
+    color: #fff;
+    margin-bottom: 5px;
+  }
+  .teacher-assignment p {
+    color: #ddd;
+    margin: 4px 0;
+  }
+  .download-btn {
+    display: inline-block;
+    margin-top: 8px;
+    background: #00c6ff;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+  }  
+  .download-btn:hover {
+    background: #0084ff;
+    transform: scale(1.05);
+  }
+  
+  /* student : Upload assignments */
+  .upload-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+  .upload-form textarea {
+    width: 100%;
+    background: #0d223a;
+    border: 1px solid #00b4d8;
+    border-radius: 8px;
+    color: white;
+    padding: 10px;
+    resize: none;
+    font-size: 1rem;
+    font-family: "Poppins", sans-serif;
+  }
+  .upload-form textarea::placeholder {
+    color: #a0a0a0;
+  }
+  .upload-form input[type="file"] {
+    background: #0d223a;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #00b4d8;
+    color: white;
+    cursor: pointer;
+    width: 100%;
+  }
+  .upload-form button {
+    background: #00b4d8;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  .upload-form button:hover {
+    background: #0096c7;
+    transform: scale(1.05);
+  }
+  
+  /* student : Logout */
+  .student-page .logout {
+    display: block;
+    text-align: center;
+    margin: 10px auto 10px;
+    width: 150px;
+    text-decoration: none;
+    background: #ff4747;
+    color: #fff;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+  }
+  .student-page .logout:hover {
+    background: #e63e3e;
+    box-shadow: 0 0 10px #ff4747;
+  }
+
+  /* student : Footer */
+  .student-page footer {
+    font-size: 13px;
+    color: #aaa;
+    text-align: center;
+  }
+
+
+
+
+
+
+
+
+
+
+/* clerk : Body */
+.clerk-page {
+    background: linear-gradient(135deg, #0a0f1a, #111c2d);
+    color: white;
+    font-family: "Poppins", sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* clerk : Whole content */
+  .clerk-container {
+    max-width: 900px;
+    margin: 80px auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+  
+  /* clerk : Title */
+  .clerk-page header {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(6px);
+  }
+  .clerk-page header h1 {
+    font-size: 2rem;
+    color: #00a8ff;
+    text-shadow: 0 0 15px #00a8ff;
+    animation: fadeIn 1.5s ease-in-out;
+  }
+  
+  /* clerk : Adding new student record */
+  .add-student-section,
+  .records-section {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 180, 216, 0.3);
+    transition: transform 0.3s ease;
+  }
+  .add-student-section:hover,
+  .records-section:hover {
+    transform: translateY(-5px);
+  }
+  .add-student-section h2,
+  .records-section h2 {
+    text-align: center;
+    color: #00b4d8;
+    margin-bottom: 20px;
+  }
+  .student-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  .student-form input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #00b4d8;
+    background: #0d223a;
+    color: white;
+    font-size: 1rem;
+  }
+  .student-form input::placeholder {
+    color: #aaa;
+  }
+  .student-form button {
+    background: #00b4d8;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  .student-form button:hover {
+    background: #0096c7;
+    transform: scale(1.05);
+  }
+  
+  /* clerk : Table showing data of newly admitted students */
+  .records-section table {
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+  }
+  .records-section th,
+  .records-section td {
+    padding: 10px;
+    border: 1px solid #00b4d8;
+    text-align: center;
+  }
+  .records-section th {
+    background: rgba(0, 180, 216, 0.2);
+    color: #00b4d8;
+  }
+  .records-section tr:nth-child(even) {
+    background: rgba(255, 255, 255, 0.05);
+  }
+  
+  /* student : Logout */
+  .clerk-page .logout {
+    display: block;
+    text-align: center;
+    margin: 10px auto 10px;
+    width: 150px;
+    text-decoration: none;
+    background: #ff4747;
+    color: #fff;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+  }
+  .celrk-page .logout:hover {
+    background: #e63e3e;
+    box-shadow: 0 0 10px #ff4747;
+  }
+
+  /* student : Footer */
+  .clerk-page footer {
+    font-size: 13px;
+    color: #aaa;
+    text-align: center;
+  }
+
+  /**/

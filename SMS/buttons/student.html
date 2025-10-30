@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal | SMS</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="student-page">
+    <header class="header">
+        <h1>Student Dashboard</h1>
+    </header>
+
+    <main class="student-container">
+        <!-- Notices Section -->
+        <section class="card notice-section">
+            <h2>Notices from Principal</h2>
+            <ul class="notice-list" id="studentNotices">
+                <!-- Notices will be dynamically loaded here. -->
+            </ul>
+        </section>
+
+        <!-- View uploaded assignments -->
+        <section class="card student-view-assignments">
+            <h2>View Assignments from Teachers</h2>
+            <div class="teacher-assignment" id="assignmentsContainer">
+                <!-- Teacher assignments will appear here. -->
+            </div>
+        </section>
+
+        <!-- Upload Section -->
+        <section class="card upload-section">
+            <h2>Upload Assignment / Homework</h2>
+            <form class="upload-form" id="assignmentForm">
+                <textarea id="assignmentDesc" placeholder="Enter short description about assignment..." rows="3" required></textarea>
+                <input type="file" id="assignmentFile" accept=".pdf,.doc,.docx,.jpg,.png" required>
+                <button type="submit">Upload</button>
+            </form>
+            <p id="uploadMsg"></p>
+        </section>
+
+        <!-- Logout -->
+        <a href="../index.html" class="logout">Logout</a>
+
+        <footer>© 2025 School Management System | Principal Panel</footer>
+
+    </main>
+
+
+    <script src="../script.js"></script>  
+
+
+</body>
+
+</html>
